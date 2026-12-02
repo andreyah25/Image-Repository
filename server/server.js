@@ -13,6 +13,22 @@ const sharp = require("sharp");
 
 const app = express();
 
+app.use((req, res, next) => {
+    res.setHeader(
+        "Content-Security-Policy",
+        "default-src 'self'; " +
+        "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; " +
+        "style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; " +
+        "font-src 'self' https://cdnjs.cloudflare.com; " +
+        "img-src 'self' data: https:; " +
+        "connect-src 'self' https:; " +
+        "frame-ancestors 'self';"
+    );
+
+    res.setHeader("X-Frame-Options", "SAMEORIGIN");
+
+    next();
+});
 const allowedOrigins = [
     "https://captured-admin-studio.onrender.com",
     "https://captured-photo-studio.onrender.com",

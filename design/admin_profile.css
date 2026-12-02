@@ -400,11 +400,6 @@
     font-size: 30px;
 }
 
-
-/* =========================================================
-   TITLE
-========================================================= */
-
 .notification-modal-card h2 {
     margin: 0 0 10px;
 
@@ -413,11 +408,6 @@
     font-size: 22px;
     font-weight: 600;
 }
-
-
-/* =========================================================
-   MESSAGE
-========================================================= */
 
 .notification-modal-card p {
     margin: 0 auto;
@@ -431,11 +421,6 @@
 
     line-height: 1.6;
 }
-
-
-/* =========================================================
-   BUTTON
-========================================================= */
 .notification-close-btn {
     margin-top: 25px;
 
@@ -476,11 +461,6 @@
 .notification-close-btn:active {
     transform: scale(0.98);
 }
-
-/* =========================================================
-   SUCCESS
-========================================================= */
-
 .notification-modal-card.success
 .notification-icon-wrapper {
     background-color: #e5f3eb;
@@ -490,12 +470,6 @@
 .notification-icon-wrapper i {
     color: #639A88;
 }
-
-
-/* =========================================================
-   ERROR
-========================================================= */
-
 .notification-modal-card.error
 .notification-icon-wrapper {
     background-color: #fbeaea;
@@ -505,12 +479,6 @@
 .notification-icon-wrapper i {
     color: #d9534f;
 }
-
-
-/* =========================================================
-   WARNING
-========================================================= */
-
 .notification-modal-card.warning
 .notification-icon-wrapper {
     background-color: #fff4df;
@@ -520,12 +488,6 @@
 .notification-icon-wrapper i {
     color: #d89520;
 }
-
-
-/* =========================================================
-   LOADING
-========================================================= */
-
 .notification-modal-card.loading
 .notification-icon-wrapper {
     background-color: #edf3f1;
@@ -539,12 +501,6 @@
 .notification-spinner {
     animation: profileNotificationSpin 0.9s linear infinite;
 }
-
-
-/* =========================================================
-   MODAL ANIMATION
-========================================================= */
-
 @keyframes profileNotificationIn {
 
     from {
@@ -558,12 +514,6 @@
     }
 
 }
-
-
-/* =========================================================
-   SPINNER ANIMATION
-========================================================= */
-
 @keyframes profileNotificationSpin {
 
     from {
@@ -575,12 +525,6 @@
     }
 
 }
-
-
-/* =========================================================
-   RESPONSIVE
-========================================================= */
-
 @media (max-width: 480px) {
 
     .notification-modal-card {
