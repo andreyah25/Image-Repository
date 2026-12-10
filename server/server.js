@@ -3423,6 +3423,12 @@ const paymongoData = await response.json();
     "PAYMONGO RESPONSE:",
     JSON.stringify(paymongoData, null, 2)
 );*/
+console.log("========== PAYMONGO DEBUG ==========");
+console.log("REQUEST URL:", "https://api.paymongo.com/v1/checkout_sessions");
+console.log("HTTP STATUS:", response.status);
+console.log("HTTP OK:", response.ok);
+console.log("RESPONSE BODY:", JSON.stringify(paymongoData, null, 2));
+console.log("====================================");
 
 
 if (!response.ok) {
